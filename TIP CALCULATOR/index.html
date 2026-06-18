@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TIP CALCULATOR</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="input-section">
+        <div class="bill-input">
+          <label for="bill">Bill</label>
+
+          <div class="input-box">
+            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+            <input type="number" id="bill" placeholder="500" class="input-rupee" />
+          </div>
+        </div>
+
+        <div class="tip-buttons">
+          <div class="header">
+             <p>Select Tip %</p>
+          </div>
+          <div class="button">
+          <button class="percentage">5%</button>
+          <button class="percentage">10%</button>
+          <button class="percentage">15%</button>
+          <button class="percentage">20%</button>
+          <button class="percentage">25%</button>
+          <button class="custom percentage">Custom</button>
+          </div>
+          
+        </div>
+
+        <div class="people-input">
+          <label for="bill">Number Of People</label>
+          <div class="input-box">
+            <span><i class="fa-solid fa-user"></i></span>
+            <input type="number" placeholder="10" class="people" />
+          </div>
+          
+        </div>
+      </div>
+
+      <div class="result-section">
+        <div class="tip-amount-box">
+          <div class="tip-text">
+            <p>Tip Amount</p>
+            <p>/person</p>
+          </div>
+
+          <div class="tip-price">
+            <h4 class="tip"><i class="fa-solid fa-indian-rupee-sign"></i>00</h4>
+          </div>
+        </div>
+
+        <div class="total-amount-box">
+          <div class="total-text">
+            <p>Total</p>
+            <p>/person</p>
+          </div>
+
+          <div class="total-price">
+            <h4 class="total"><i class="fa-solid fa-indian-rupee-sign"></i>00</h4>
+          </div>
+        </div>
+        <div class="reset">
+          <button class="reset">Reset</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

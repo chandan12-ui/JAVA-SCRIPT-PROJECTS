@@ -1,0 +1,100 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100vh;
+    width: 100%;
+    background-color: aqua;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    font-family: Arial, sans-serif;
+}
+
+.container{
+    width: 100%;
+    max-width: 400px;
+    background-color: antiquewhite;
+    padding: 1.5rem;
+    border-radius: 10px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.container h2{
+    text-align: center;
+}
+
+.add-task{
+    width: 100%;
+    display: flex;
+    gap: 0.5rem;
+}
+
+.add{
+    flex: 1;
+    padding: 0.5rem;
+}
+
+.add-task button{
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+}
+
+.tasks{
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.task{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+
+    background-color: white;
+    padding: 0.7rem;
+    border-radius: 6px;
+}
+
+.task p{
+    flex: 1;
+    word-break: break-word;
+}
+
+.task button{
+    padding: 0.3rem 0.6rem;
+    cursor: pointer;
+}
+
+/* Mobile */
+@media (max-width: 480px){
+
+    .container{
+        padding: 1rem;
+    }
+
+    .add-task{
+        flex-direction: column;
+    }
+
+    .add-task button{
+        width: 100%;
+    }
+
+    .task{
+        flex-wrap: wrap;
+    }
+
+    .task button{
+        width: 100%;
+    }
+}
+

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="cotainer">
+        <div class="head">
+            <input type="text" placeholder="Enter your Location" class="input">
+            <button class="search"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+       
+        <div class="location-not-found">
+            <h3>Sorry ! Location Not Found</h3>
+            <img src="./Assets/404.png" alt="">
+        </div>
+
+        <div class="weather-body">
+             <div class="image">
+            <img src="./Assets/cloud.png" alt="image" class="weather-image">
+        </div>
+        <div class="celcius">
+            <h2 class="tempreture">0</h2>
+            <p class="description"></p>
+        </div>
+        <div class="weather-report">
+           <div class="humadity">
+            <div class="icon">
+                <i class="fa-solid fa-droplet"></i>
+            </div>
+            <div class="report">
+                <p class="humadity-percentage">0</p>
+                <p class="humadity-text">Humadity</p>
+            </div>
+           </div>
+           <div class="wind-speed">
+            <div class="icon">
+                <i class="fa-solid fa-wind"></i>
+            </div>
+             <div class="report">
+                <p class="wind-speed-degree">0</p>
+                <p class="wind-speed-text">Wind Speed</p>
+            </div>
+           </div>
+        </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
